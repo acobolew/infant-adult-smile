@@ -1,0 +1,8 @@
+.DS_Store
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+data/cluster_output/
+local_postprocessing_output/
+.positai

@@ -1,0 +1,43 @@
+---
+title: "LaTeX equations for manuscript"
+format: html
+editor: visual
+---
+
+Principal diagonal in Table S2 in Supplemental Materials B has these cells:
+
+$$
+\begin{align*}
+-\lambda_{00.01}& \\ - \lambda_{00.10}& \\ - \lambda_{00.01}\lambda_{00.10}&
+\end{align*}
+$$
+
+$$
+\begin{align*}
+-\lambda_{01.00}&  \\ - \lambda_{01.00}\lambda_{01.11}& \\ - \lambda_{01.11}&
+\end{align*}
+$$
+
+$$
+\begin{align*}
+-\lambda_{10.00}&  \\ - \lambda_{10.01}\lambda_{10.10}& \\ - \lambda_{10.11}&
+\end{align*}
+$$
+
+$$
+\begin{align*}
+- \lambda_{11.01}\lambda_{11.10}& \\ -\lambda_{11.01}& \\ - \lambda_{11.10}&
+\end{align*}
+$$
+
+Supplemental Materials B has these equations in the narrative:
+
+$$
+\lambda_{00.11} = \lambda_{00.01} \lambda_{00.10} + O(\lambda_{00.01}^3 + \lambda_{00.10}^3)
+$$
+
+$$
+\lambda_{00.00} = -\lambda_{00.10} - \lambda_{00.01} - \lambda_{00.01}\lambda_{00.10} + O(\lambda_{00.01}^3 + \lambda_{00.10}^3)
+$$
+
+## 
